@@ -1,0 +1,9 @@
+# Ising ground-state accuracy
+
+- [Overview](README.md) gives both regimes. Fix a positive accuracy exponent before the large-square limit.
+- [Theorem](science/README.md) defines the free square, incident load and squared data fidelity.
+- [Upper bound](science/interface.md) uses both endpoints of sign-changing terms and constructs the exact parent.
+- [Approximate parent](science/clock.md) proves an attainable gap on all auxiliary sectors.
+- [Attribution](references/RELATED_WORK.md) identifies the imported classical inputs.
+- [Study](learning/README.md) links one textbook to the 30 project milestones.
+- [Reproduce](verification/README.md) gives finite controls. No annealing time follows.
